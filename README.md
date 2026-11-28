@@ -7,6 +7,7 @@
 [![Crates.io](https://img.shields.io/crates/v/geoveil-mp.svg)](https://crates.io/crates/geoveil-mp)
 [![PyPI](https://img.shields.io/pypi/v/geoveil-mp.svg)](https://pypi.org/project/geoveil-mp/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/geoveil-mp.svg)](https://pypi.org/project/geoveil-mp/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24626499.svg)](https://doi.org/10.5281/zenodo.24626499)
 [![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-red.svg)](LICENSE)
@@ -260,12 +261,16 @@ Free for research, education, personal and other non-commercial use, provided yo
 
 ## Citation
 
+If you use geoveil-mp, please cite it through its Zenodo DOI, which covers all versions: [10.5281/zenodo.24626499](https://doi.org/10.5281/zenodo.24626499).
+
 ```bibtex
 @software{geoveil_mp,
   author  = {Dulea-Flueras, Miluta},
   title   = {geoveil-mp: GNSS Code Multipath Analysis Library},
   year    = {2026},
   version = {1.0.1},
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.24626499},
   url     = {https://github.com/miluta7/geoveil-mp},
   license = {PolyForm-Noncommercial-1.0.0}
 }
