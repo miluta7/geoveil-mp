@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "geoveil-mp: GNSS code multipath analysis library"
+abstract: "GNSS code multipath analysis library: per-code MP linear combinations, cycle-slip detection, SNR series export, SNR wavelet analysis and first Fresnel zone mapping. Rust core with Python bindings."
+authors:
+  - family-names: "Dulea-Flueraș"
+    given-names: "Miluță"
+    orcid: "https://orcid.org/0009-0006-2618-4735"
+    affiliation: "National Center for Cartography, Romania"
+doi: "10.5281/zenodo.24626499"
+license: "PolyForm-Noncommercial-1.0.0"
+repository-code: "https://github.com/miluta7/geoveil-mp"
+url: "https://miluta7.github.io/geoveil-mp/"
+keywords:
+  - GNSS
+  - multipath
+  - cycle slips
+  - SNR
+  - wavelet analysis
+  - Fresnel zones
+  - RINEX
